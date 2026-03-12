@@ -2,7 +2,7 @@
 
 # OpenClaw Time Machine
 
-### Ctrl+Z for your AI coding assistant.
+### Ctrl+Z for your OpenClaw.
 
 Every file change. Every command. Fully automatic.
 Browse your timeline. One-click revert. Never lose work again.
