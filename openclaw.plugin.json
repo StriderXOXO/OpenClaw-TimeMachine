@@ -1,0 +1,17 @@
+{
+  "id": "time-machine",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": { "type": "boolean", "default": true },
+      "retentionDays": { "type": "number", "default": 30 },
+      "maxSnapshotSizeMb": { "type": "number", "default": 50 },
+      "excludePatterns": {
+        "type": "array",
+        "items": { "type": "string" },
+        "default": ["node_modules/**", ".git/**", "*.lock", "dist/**"]
+      }
+    }
+  }
+}

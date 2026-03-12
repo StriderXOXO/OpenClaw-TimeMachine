@@ -1,0 +1,50 @@
+{
+  "name": "openclaw-time-machine",
+  "version": "1.0.0",
+  "description": "Visual undo for AI coding actions — snapshot, browse, and one-click revert for OpenClaw",
+  "type": "module",
+  "license": "MIT",
+  "author": "StriderXOXO",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StriderXOXO/OpenClaw-TimeMachine.git"
+  },
+  "homepage": "https://github.com/StriderXOXO/OpenClaw-TimeMachine",
+  "bugs": "https://github.com/StriderXOXO/OpenClaw-TimeMachine/issues",
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "time-machine",
+    "undo",
+    "revert",
+    "ai-coding",
+    "snapshot"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "lit": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "openclaw": ">=2026.1.26",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.26"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
