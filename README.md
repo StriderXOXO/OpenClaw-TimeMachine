@@ -1,30 +1,48 @@
+<div align="center">
+
 # OpenClaw Time Machine
 
-**Visual undo for AI coding actions. Snapshot every change, browse your timeline, one-click revert.**
+### Ctrl+Z for your AI coding assistant.
+
+Every file change. Every command. Fully automatic.
+Browse your timeline. One-click revert. Never lose work again.
 
 [![CI](https://github.com/StriderXOXO/OpenClaw-TimeMachine/actions/workflows/ci.yml/badge.svg)](https://github.com/StriderXOXO/OpenClaw-TimeMachine/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D22-brightgreen.svg)](https://nodejs.org/)
 
----
-
-## The Problem
-
-AI coding assistants move fast. They edit files, run commands, create new code — all in seconds. But what happens when you need to go back?
-
-**Time Machine** gives you a complete, automatic undo history for every action your AI takes. No manual snapshots. No git gymnastics. Just revert.
+</div>
 
 ---
 
-## Features
+<table>
+<tr>
+<td width="50%">
 
-- **Automatic Snapshots** — Every AI tool call (write, edit, bash, etc.) captures before/after file states with zero configuration
-- **One-Click Revert** — Roll back to any point in your session timeline, restoring all affected files
-- **Smart Conflict Detection** — Detects when you've manually edited a file after the AI touched it, with three resolution strategies: `backup`, `force`, or `skip`
-- **Content-Addressable Storage** — SHA-256 hashed, gzip-compressed blob store means identical file contents are stored only once
-- **Neo-Brutalist Web UI** — Browse your timeline, view rich diffs, and trigger reverts from a polished web interface
-- **Background Retention** — Automatic cleanup of old snapshots (default: 30 days) so storage never grows unbounded
-- **Comprehensive Bash Parsing** — Tracks file changes from `rm`, `mv`, `cp`, `touch`, `chmod`, `tee`, `sed`, `curl`, `wget`, `git checkout`, and chained commands
+### :camera: Automatic Snapshots
+Every AI action — file writes, edits, shell commands — is captured instantly. Zero setup. Just install and forget.
+
+### :rewind: One-Click Revert
+See something wrong? Roll back to any point in your session. All affected files are restored automatically.
+
+### :shield: Conflict Protection
+Edited a file after the AI touched it? Time Machine detects the conflict and lets you choose: **backup**, **force**, or **skip**.
+
+</td>
+<td width="50%">
+
+### :art: Beautiful Web Timeline
+A neo-brutalist web UI lets you browse every action, view rich diffs, and trigger reverts — all from your browser.
+
+### :floppy_disk: Smart Storage
+Content-addressable blob store with SHA-256 hashing and gzip compression. Same content is never stored twice.
+
+### :broom: Self-Cleaning
+Old snapshots are automatically purged after 30 days (configurable). Storage stays lean without manual cleanup.
+
+</td>
+</tr>
+</table>
 
 ---
 
